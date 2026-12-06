@@ -4,7 +4,7 @@
 
 🧑‍🎓 I'm currently a Game/Animation student at Swinburne University of Technology.
 
-🎯 My main focus is game, but I also have experience in animation and graphic design
+🎯 My main focus is game, but I also have experience in animation and graphic design.
 
 🗂️ Check out my works on my [Portfolio Website](https://bk3000gamer.github.io/Portfolio-Website/index.html) and [LinkedIn](https://www.linkedin.com/in/khoihoang-/)
 
